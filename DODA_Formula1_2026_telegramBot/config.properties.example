@@ -1,0 +1,4 @@
+# Dati da ottenere tramite @BotFather.
+BOT_TOKEN=INSERISCI_TOKEN
+BOT_USERNAME=INSERISCI_USERNAME
+DB_PATH=f1_2026.db

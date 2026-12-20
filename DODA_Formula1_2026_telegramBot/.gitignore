@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+config.properties
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
